@@ -1,0 +1,13 @@
+DataSet Links Used In Project
+
+Cleaned_ecommerce_data.csv
+
+https://drive.google.com/file/d/1YZ0AE8KsqtysI8BIyXsJtvCmOVD0XCh1/view?usp=sharing
+
+2- order_items.csv
+
+https://drive.google.com/file/d/1cp87CCJkSNm-WnQnpTPAxT8LvhcS6R18/view?usp=sharing
+
+3- product_catalog.csv
+
+https://drive.google.com/file/d/11ydY5Sgb_m9M7A4shVviJ9BEJIxdDItd/view?usp=sharing
